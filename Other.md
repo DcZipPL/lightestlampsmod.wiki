@@ -9,9 +9,9 @@ Redstone
 * Redstone on <img src="https://dczippl.tk/img/wip.png" width="22">
 
 Waste
-* Neutralize Waste
-* Store <img src="https://dczippl.tk/img/wip.png" width="22">
-* Dump <img src="https://dczippl.tk/img/wip.png" width="22">
+* Neutralize Waste: No side effect, not stores waste.
+* Store: Store waste ex. bromine. <img src="https://dczippl.tk/img/wip.png" width="22">
+* Dump: Dump into air, may cause poison nearby Centrifuge. <img src="https://dczippl.tk/img/wip.png" width="22">
 
 ### Glowstone Clusters
 Neon, Argon, Krypton Clusters can be founded in nether replacing sometimes normal glowstone,
