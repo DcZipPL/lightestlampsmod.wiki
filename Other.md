@@ -2,8 +2,15 @@
 ### Moon shard
 Moon shard is dropping from any mob during full moon.
 
-### Centrifuge
-Centrifuge after 1.13 is no more, see glowstone clusters
+### Centrifuge Modes
+Redstone
+* Ignore Redstone
+* Redstone off [WIP]
+* Redstone on [WIP]
+Waste
+* Neutralize Waste
+* Store [WIP]
+* Dump [WIP]
 
 ### Glowstone Clusters
 Neon, Argon, Krypton Clusters can be founded in nether replacing sometimes normal glowstone,
