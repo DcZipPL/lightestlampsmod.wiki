@@ -9,6 +9,6 @@ Types:
 * **Antimatter**: Increase entity spawning.
 * **Interdiction**: Pushes entities away.
 * **Light Penetration**: Passes light through blocks
-* **Grow Glow**: Speeds a bit up crops. [WIP]
+* **Grow Glow**: Speeds a bit up crops. <img src="https://dczippl.tk/img/wip.png" width="22">
 * **Rods Only**: Centrifuge works only with rods.
 * **[WIP]**: Work in progress, Not implemented.
