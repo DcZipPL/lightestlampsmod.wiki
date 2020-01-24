@@ -5,13 +5,13 @@ Moon shard is dropping from any mob during full moon.
 ### Centrifuge Modes
 Redstone
 * Ignore Redstone
-* Redstone off ![wip](https://dczippl.tk/img/wip.png)
-* Redstone on ![wip](https://dczippl.tk/img/wip.png)
+* Redstone off <img src="https://dczippl.tk/img/wip.png" width="22">
+* Redstone on <img src="https://dczippl.tk/img/wip.png" width="22">
 
 Waste
 * Neutralize Waste
-* Store ![wip](https://dczippl.tk/img/wip.png)
-* Dump ![wip](https://dczippl.tk/img/wip.png)
+* Store <img src="https://dczippl.tk/img/wip.png" width="22">
+* Dump <img src="https://dczippl.tk/img/wip.png" width="22">
 
 ### Glowstone Clusters
 Neon, Argon, Krypton Clusters can be founded in nether replacing sometimes normal glowstone,
