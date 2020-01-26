@@ -1,1 +1,1 @@
-![ChemLib Recipe](https://dczippl.tk/img/recipe.png)
+![ChemLib Recipe](https://dczippl.tk/img/lightestlamps/recipe.png)
