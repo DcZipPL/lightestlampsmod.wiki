@@ -5,13 +5,13 @@ Moon shard is dropping from any mob during full moon.
 ### Centrifuge Modes
 Redstone
 * Ignore Redstone
-* Redstone off <img src="https://dczippl.tk/img/wip.png" width="22">
-* Redstone on <img src="https://dczippl.tk/img/wip.png" width="22">
+* Redstone off (available after version 3.2.2)
+* Redstone on (available after version 3.2.2)
 
 Waste
 * Neutralize Waste: No side effect, not stores waste.
-* Store: Store waste ex. bromine. <img src="https://dczippl.tk/img/wip.png" width="22">
-* Dump: Dump into air, may cause poison nearby Centrifuge. <img src="https://dczippl.tk/img/wip.png" width="22">
+* Store: Store waste ex. bromine. (available after version 3.2.2)
+* Dump: Dump into air, may cause poison nearby Centrifuge. (available after version 3.2.2)
 
 ### Glowstone Clusters
 Neon, Argon, Krypton Clusters can be founded in nether replacing sometimes normal glowstone,
